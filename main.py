@@ -25,7 +25,7 @@ UPGRADE = "parmesan crisp"
 LINE = (
     "Fry one egg on a lacy parmesan crisp until the cheese "
     "shatters and the yolk stays molten: salty crunch, runny "
-    "gold -- two ingredients, pure breakfast luxury."
+    "gold -- two ingredients, pure breakfast theatre."
 )
 
 URL_RE = re.compile(r"(https?://|www\.)", re.IGNORECASE)

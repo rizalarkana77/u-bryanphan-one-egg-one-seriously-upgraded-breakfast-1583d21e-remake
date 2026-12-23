@@ -7,9 +7,9 @@
 Remake entry for the make.fun competition
 [One Egg, One Seriously Upgraded Breakfast](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e).
 
-One line (157 of 180 characters):
+One line (158 of 180 characters):
 
-> Fry one egg on a lacy parmesan crisp until the cheese shatters and the yolk stays molten: salty crunch, runny gold -- two ingredients, pure breakfast luxury.
+> Fry one egg on a lacy parmesan crisp until the cheese shatters and the yolk stays molten: salty crunch, runny gold -- two ingredients, pure breakfast theatre.
 
 The upgrade is technique, not a sauce: the egg fries directly
 on a lacy parmesan crisp, so the cheese becomes a shattering
